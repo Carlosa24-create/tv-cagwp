@@ -1,0 +1,6 @@
+COMPILAR EL APK
+Opcion A (Android Studio): File > Open > esta carpeta > Build > Build APK(s).
+  APK en app/build/outputs/apk/debug/app-debug.apk
+Opcion B (sin instalar nada): sube esta carpeta a un repositorio de GitHub.
+  Pestaña Actions > Build APK > Run workflow > descarga el artefacto "TV-CAGWP-STREAM-apk".
+Tu index.html esta en app/src/main/assets/index.html (sin cambios, la interfaz es identica).
